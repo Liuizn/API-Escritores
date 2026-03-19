@@ -1,0 +1,6 @@
+@API_Escritores_HostAddress = http://localhost:5296
+
+GET {{API_Escritores_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
